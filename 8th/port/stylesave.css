@@ -1,0 +1,43 @@
+.dropbtn, .filterbtn {
+  padding: 10px;
+  
+  font-family: "Work Sans", Comic Sans;
+  font-size: inherit;
+  
+  color: var(--darker-gray-font-color);
+  background-color: var(--lightest-gray);
+  border: 2px solid var(--border-gray);
+}
+
+.dropdown { /*the whole div*/
+  position: relative;
+  display: inline-block; /*make it not stretch*/
+  top: 0;
+}
+
+.dropdown-content {
+  display: none;
+  position: relative;
+  color: var(--darker-gray-font-color);
+  background-color: var(--lightest-gray);
+  min-width: 160px;
+  box-shadow: 0px 4px 8px 0px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+.dropdown-content a {
+  color: var(--darker-gray-font-color);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {background-color: var(--hover-lightest-gray);}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: var(--hover-lightest-gray);
+}

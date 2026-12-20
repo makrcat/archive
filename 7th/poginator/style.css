@@ -1,0 +1,70 @@
+body {
+  font-family: "Quicksand", "Garamond", "Arial";
+}
+
+@media screen and (min-width: 100px) {
+  body {
+    padding: 20px;
+  }
+}
+
+@media screen and (min-width: 400px) {
+  body {
+    padding: 30px 50px 30px 50px;
+  }
+}
+
+@media screen and (min-width: 800px) {
+  body {
+    padding: 50px 100px 50px 100px;
+  } 
+}
+      
+small {
+  font-size: 12px;
+}
+
+body {
+  background-color: lightblue;
+}
+
+.div {
+  padding: 1px 0px 20px 0px;
+  min-width: 400px;
+  max-width: 600px;
+  border-radius: 6px;
+  border-left: 6px solid black;
+  border-right: 6px solid black;
+  overflow-wrap: break-word;
+  background: linear-gradient(66deg, purple, lightcoral)
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 25px #e665a6, 0 0 40px #e665a6, 0 0 25px#e665a6, 0 0 27px #e665a6, 0 0 30px #e665a6;
+  }
+  
+  to {
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff4da6, 0 0 40px #ff4da6, 0 0 50px #ff4da6, 0 0 60px #ff4da6, 0 0 70px #ff4da6, 0 0 80px #ff4da6;
+  }
+}
+
+.line {
+  font-size: 20px;
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+  padding: 0.25em 0.5em;
+  text-decoration: none;
+  border-bottom: solid 3px #8e2f2f;
+  border-left: solid 3px #8e2f2f;
+  color: #8e2f2f;
+  transition: .4s;  
+}
+
+.line:hover {
+  padding-left: 0.7em;
+  padding-right: 0.3em;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+

@@ -1,0 +1,117 @@
+.filterbtn {
+  padding: 10px;
+  
+  font-family: "Work Sans", Comic Sans;
+  font-size: inherit;
+  
+  color: var(--darker-gray-font-color);
+  background-color: var(--lightest-gray);
+  border: 2px solid var(--border-gray);
+}
+
+.filterbtn:hover {
+  text-decoration: underline;
+}
+
+#project-top {
+  display: flex;
+  flex-direction: row;
+}
+
+#project-top-img {
+  display: block;
+  width: 30%;
+  height: auto;
+  object-fit: cover;
+  background-color: #EFF2F4;
+  opacity: 70%;
+}
+
+@media only screen and (max-width: 599px) {
+  #project-top-img {
+    display: none;
+  }
+}
+
+#project-top-desc {
+  margin-left: 5px;
+  width: 100%;
+  /*background-color: #ffe5e5;*/
+  border-left: 1px solid var(--border-gray);
+  padding-left: 5px;
+  display: block; /*make large and fill up rest*/
+}
+
+.card-title {
+  font-size: 32px;
+  margin-bottom: -5px;
+  padding: 0;
+}
+
+.card-desc {
+  margin-bottom: 10px;
+}
+
+#project-tags {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+#project-tag {
+  background-color: var(--hover-lightest-gray);
+  padding: 2px 6px;
+  margin-right: 5px;
+  display: inline-block;
+}
+
+#project-date {
+  margin-bottom: 5px;
+}
+
+#project-tag.Gametag { background-color: #fde7e7; }
+#project-tag.Funtag { background-color:  #fce9d9;  }  /*same*/
+#project-tag.Misctag { background-color:  #fbfcd9;  } /*same*/
+#project-tag.Templatetag { background-color:  #fbfcd9;  }
+#project-tag.Usefultag { background-color:  #fbfcd9;  }
+
+
+#project-tag.special {
+  padding: 2px 6px;
+  margin-right: 5px;
+}
+
+#project-top-title-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-gray);
+  margin-bottom: 5px;
+}
+
+a.link-opennew {
+  border: 1px solid var(--border-gray);
+  padding: 2px 6px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+a.link-opennew:hover {
+  background-color: var(--hover-lightest-gray)
+}
+
+ .bookmark {
+  position: relative;
+  width: 50px;
+  height: 0;
+  border-bottom: 15px solid var(--border-gray);
+  border-top: 14px solid var(--border-gray);
+  border-right: 10px solid transparent;
+}
+
+.bookmark span {
+  position: absolute;
+  margin-top: -12px;
+  margin-left: 4px;
+}

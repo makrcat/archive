@@ -1,0 +1,3 @@
+- put some functions in a giant class which represents the game engine
+- PHYSICSCSCSDCISDCJOID
+- figure out let and var diffrent cuz the both work and i the confuse ikd

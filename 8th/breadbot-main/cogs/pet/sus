@@ -1,0 +1,14 @@
+@tree.command(name = "simp", description = "simp card")
+async def simp(interaction, avatar : str):
+  #await ctx.trigger_typing() 
+
+  #if avatar == "":
+  #  avatar = interaction.author.avatar.url
+  #  what??
+  
+  r = requests.get('https://some-random-api.ml/canvas/simpcard', data={'avatar': avatar}, stream=True)
+  
+  with open('simp.png', 'wb') as lolsimp:
+    shutil.copyfileobj(r.raw, lolsimp)
+  
+  await interaction.response.send_message(file=discord.File("simp.png"))

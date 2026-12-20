@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta percentage="viewport" content="width=device-width">
+    <link href='https://fonts.googleapis.com/css?family=Quicksand' rel='stylesheet'>
+    <title>replit</title>
+
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <style>
+
+      @keyframes fadein {
+        from {opacity: 0.0;}
+        to {opacity: 1.0;}
+      }
+
+      body {
+        text-size: 30px;
+        background: linear-gradient(98deg, #fff, #9792F3)
+      }
+      
+      .result {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: lavender;
+        border-radius: 6px;
+        padding: 20px 20px 0px 20px;
+        min-width: 100px;
+      }
+
+      #pogness {
+        text-size: 40px;
+      }
+
+    </style>
+  </head>
+  <body>
+    
+    <center>
+      
+      <div class="result">
+
+        <div id="pog?"></div>
+        <h1 id="t"></h1>
+        <p id="pogness"></p>
+      </div>
+
+    </center>
+
+    <script src="script.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script>
+
+
+      const nums = ["0", "1", "2", "3", "4" ,"5", "6", "7", "8", "9"];
+
+      percentage = ""
+      
+      const min = 0;
+      const max = 9;
+      var randomval = 0;
+
+      for (let i = 0; i < 2; i++) {
+        var randomval = -1 * Math.floor(Math.random() * (min - max + 1) + min);
+        var percentage = percentage + nums[randomval];
+      }
+      
+      var percentage = percentage + "."
+
+      for (let i = 0; i < 3; i++) {
+        var randomval = -1 * Math.floor(Math.random() * (min - max + 1) + min);
+        var percentage = percentage + nums[randomval];
+      }
+
+      intpercentage = parseInt(percentage)
+      var percentage = percentage + "%";
+
+      if (intpercentage >= 99 && intpercentage < 100) {
+        var img = document.createElement("img");
+        img.src = "images/godpog.png";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img);
+      }
+
+      else if (intpercentage >= 90 && intpercentage < 99) {
+        var img = document.createElement("img");
+        img.src = "images/veerypog.jpeg";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img);
+      }
+
+      else if (intpercentage >= 80 && intpercentage < 90) {
+        var img = document.createElement("img");
+        img.src = "images/verypog.jpg";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img);
+      }
+      else if (intpercentage >= 60.420 && intpercentage < 80) {
+        var img = document.createElement("img");
+        img.src = "images/pogg.png";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img);
+      }
+
+      else if (intpercentage === 69.420) {
+        var img = document.createElement("img");
+        img.src = "images/wow.jpg";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img)
+      }
+        
+      else if (intpercentage >= 40 && intpercentage < 69.420) {
+        var img = document.createElement("img");
+        img.src = "images/kindapog.jpg";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img);
+      }
+
+        
+      else if (intpercentage >= 40 && intpercentage < 20) {
+        var img = document.createElement("img");
+        img.src = "images/notpog.png";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img);
+        
+      }
+      else {
+        var img = document.createElement("img");
+        img.src = "images/unpog.png";
+
+        var div = document.getElementById("pog?");
+        div.appendChild(img);
+      }
+
+      
+      var r = "You are "+percentage+" POG. Thank you for using Poginator.";
+
+      var i = 0;
+      var text = r; /* The text */
+      var speed = 50; /* The speed/duration of the effect in milliseconds */
+
+      function this_() {
+        if (i < text.length) {
+          document.getElementById("t").innerHTML += text.charAt(i);
+          i++;
+          setTimeout(this_, speed);
+        }
+      }
+
+      this_()
+
+      
+      
+    </script>
+
+  </body>
+</html>

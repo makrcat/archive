@@ -1,0 +1,6 @@
+make sure to change INPUTBOXID (for the URL string)
+you can add a <form> that wraps the whole thing btw
+dont add submit button just listen for user pressing enter
+
+yay
+cool

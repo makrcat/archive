@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <link href='https://fonts.googleapis.com/css?family=Barlow' rel='stylesheet'>
+    <title>replit</title>
+
+    <link href="pogstuff.css" rel="stylesheet" type="text/css" />
+    <link href="a.css" rel="stylesheet" type="text/css" />
+    <style>
+
+      body {
+        text-size: 30px;
+      }
+
+      @keyframes fade {
+        0% {top: 0px;}
+        50% {opacity: 0.7}
+        99% {opacity: 0.0}
+        100% {display: none}
+      }
+
+      @keyframes fadein {
+        0% {opacity: 0.4;}
+        40%{opacity: 0.8;}
+        43%{opacity: 0.86;}
+        46%{opacity: 0.92;}
+        48%{opacity: 0.86;}
+        50%{opacity: 0.8;}
+        100%{opacity: 0.4;}
+      }
+
+      .p {
+        opacity: 0.0;
+        animation-iteration-count: 1;
+        animation: fade 4s;
+      }
+
+      .o {
+        opacity: 0.0;
+        animation-iteration-count: 1;
+        animation: fade 6s;
+      }
+
+      .g {
+        opacity: 0.0;
+        animation-iteration-count: 1;
+        animation: fade 8s;
+      }
+
+      #o {
+        opacity: 0.0;
+        animation-iteration-count: 1;
+        animation: fade 6s;
+        animation-delay: 13s;
+      }
+
+      #t {
+        opacity: 0.0;
+        animation-iteration-count: 1;
+        animation: fade 6s;
+        animation-delay: 20s;
+      }
+
+      #th {
+        opacity: 0.0;
+        animation-iteration-count: 1;
+        animation: fade 6s;
+        animation-delay: 27s;
+      }
+      
+      #f {
+        opacity: 0.0;
+        animation-iteration-count: 1;
+        animation: fade 6s;
+        animation-delay: 34s;
+      }
+
+      #fi {
+        
+        /*text-decoration: none;*/
+        position: fixed;
+        opacity: 0;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        animation: fadein linear 7s infinite;
+        animation-delay: 42s;  
+      }
+
+      /*#fi:hover {
+        color: #fff;
+        text-align: center;
+        -webkit-animation: glow 1s ease-in-out infinite alternate;
+        -moz-animation: glow 1s ease-in-out infinite alternate;
+        animation: glow 1s ease-in-out infinite alternate;
+      }*/
+
+      
+    </style>
+  </head>
+  <body>
+    
+    <center>
+      
+      <div class="glitch">
+
+        <div id="l" class="p">P</div>
+        <div id="l" class="o">O</div>
+        <div id="l" class="g">G</div>
+
+        <div class="loader" style="position:fixed"></div>
+
+        <div id="o" style="position: fixed;top: 0px; right:0px;   text-align:right;">Gathering imaginational limits...</div>          
+        <div id="t" style="position: fixed;top: 0px; left:0px;   text-align:left;">Finding weaknesses...</div>
+        <div id="th" style="position: fixed;top: 0px; left:0px;">Reviewing morals and ideals...</div>
+        <div id="f" style="position: fixed;top: 0px; right:0px;">Grasping curiosity...</div>
+
+        <div id="fi" style="position:fixed"><div class="btn-1"><a href="result.html" title="Click to reveal your inner pog rating."><span>Done.</span></a></div></div>
+
+        <!--AFLKJASKLDAJSLKDJSKL THIS STUPID BUTTON TOOK SO LONG -->
+
+    </center>
+
+  </body>
+</html>

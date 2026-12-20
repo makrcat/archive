@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@700&family=Cedarville+Cursive&family=Work+Sans&display=swap');
+
+html, body {
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  --lightest-gray: #f0f2f4;
+  --hover-lightest-gray: #e5e8eb;
+  --border-gray: #e3e3e3;
+  --sidebar-percent: 20%;
+  --gray-font-color: #8c9097;
+  --darker-gray-font-color: #5f6267;
+  --top-sidebar-percent-vh: 15vh;
+  --top-sidebar-percent-sm-vh: 10vh;
+}
+
+body {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+
+  font-family: "Work Sans", Arial;
+}
+
+/*pre-define some things*/
+/*maybe this?*/
+p {
+  padding: 0;
+  margin: 0;
+}
+/**/
+
+@media only screen and (min-width: 1000px) {
+  #side { 
+    height: 100%;
+    width: var(--sidebar-percent);
+    position: fixed;
+    z-index: 9999;
+    background-color: var(--lightest-gray);
+    border-right: 1px solid var(--border-gray);
+  }
+
+  #main { 
+    margin-left: var(--sidebar-percent);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: absolute;
+    width: calc(100% - var(--sidebar-percent));
+    min-height: 100%;
+    background-image: url("images/paper-square.png");
+  }
+
+  #side-link { /*changes on mobile*/
+    display: block;
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: inherit;
+
+    text-decoration: none;
+    text-align: center;
+    color: var(--gray-font-color);
+  }
+
+  #side-link.cat {
+    position: absolute;
+    bottom: -5px;
+    padding: 0;
+    margin: 0;
+  }
+
+  #large-card {
+    font-size: 50px;
+  }
+
+  #large-card, #card {
+    width: 60%;
+  }
+    
+  #side-link.large-side-text {
+    font-size: 50px;
+    padding-top: 20px; /*default is 10px*/
+    padding-bottom: 20px; /*default is 10px*/
+  }
+}
+
+@media only screen and (max-width: 999px) {
+  #side { 
+    height: var(--top-sidebar-percent-vh);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    background-color: var(--lightest-gray);
+    border-bottom: 1px solid var(--border-gray);
+  }
+
+  #main { 
+    margin-top: var(--top-sidebar-percent-vh);
+    padding-top: 40px;
+    padding-bottom: 20px;
+    position: absolute;
+    width: 100%;
+    /*height idk*/
+    background-image: url("images/paper-square.png");
+  }
+
+  #side-link { /*changes on mobile*/
+    display: inline-block;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: inherit;
+
+    text-decoration: none;
+    text-align: center;
+    color: var(--gray-font-color);
+  }
+
+  #side-link.cat {
+    display: none;
+  }
+
+  #large-card {
+    font-size: 35px;
+  }
+
+  #large-card, #card {
+    width: 75%;
+  }
+  
+  #side-link.large-side-text {
+    font-size: 35px;
+    padding-top: 5px; /*default is 10px*/
+    padding-bottom: 5px; /*default is 10px*/
+  }
+  
+}
+
+@media only screen and (min-width: 501px) {
+  #lg { display: inline-block; }
+  #sm { display: none; }
+}
+  
+@media only screen and (max-width: 500px) {
+  #lg { display: none; }
+  #sm { display: inline-block; }
+  #side { height: var(--top-sidebar-percent-sm-vh); }
+  #main { margin-top: var(--top-sidebar-percent-sm-vh); }
+}
+
+#side-link:hover {
+  background-color: var(--hover-lightest-gray);
+}
+
+.funny-font {
+  padding: 0;
+  margin: 0;
+  font-family: "Cedarville Cursive", Comic Sans;
+}
+
+.chonky-font {
+  padding: 0;
+  margin: 0;
+  font-family: "Cabin Sketch", Comic Sans;
+}
+
+#large-card {
+  display: inline-block; /*prevent margin collapse*/
+  padding: 10px;
+  margin: 5px 0px 5px 0px;
+  font-family: "Cabin Sketch", Comic Sans;
+  color: var(--darker-gray-font-color);
+  background-color: var(--lightest-gray);
+  border: 1px solid var(--border-gray);
+}
+
+#card {
+  display: inline-block; /*prevent margin collapse*/
+  padding: 10px;
+  margin: 5px 0px 5px 0px;
+  
+  background-color: var(--lightest-gray);
+  border: 1px solid var(--border-gray);
+
+  color: var(--darker-gray-font-color);
+  text-align: left;
+  line-height: 25px;
+}
+
+a {
+  color: var(--gray-font-color);
+  text-decoration-color: var(--border-gray);
+}
+

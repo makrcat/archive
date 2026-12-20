@@ -1,0 +1,9 @@
+lets see.
+
+- pets: weekly reset of plays, and check if play enough
+DONE
+
+- pet tour & interactions
+- figure out if we want pet food to be auto
+  - if yes, need pet auto
+  - alrighty then

@@ -1,0 +1,30 @@
+class = Main -> refers to cards
+id = main -> the entire div (rename to main-area)
+
+id = Main -> toggle buttons (rename to Main-toggle) DONE
+
+today I learned. something. I didnt wreit that that one.
+anyways, today I learned that DOM access only finds inline elements, which is annoying.
+
+
+idea: 
+make select 
+(click +)
+make select filter 
+yay
+possibley
+
+ok also
+cards info
+- image
+- code link
+- demo link (maybe)
+- title
+- date
+- description
+- main tags
+- other tags
+
+
+https://replit.com/@Coder100/GoldenrodPrestigiousTruetype#public/index.html 
+for 404 pages!

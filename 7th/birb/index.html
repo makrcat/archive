@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<!--randumb ideas:
+  levels for how much is drained from birbs bars, increase when a certain amount of time passes
+  cleaning takes water, which only refills with every level, or birb feather collection, but you can increase storage
+  playing decreases both chonkiness and hygiene, and drops birb feathers, 
+  feeding requires food, which costs borbcoins. you get these by selling birb feathers or advancing to the next level
+  !!!!!!!!!!!!!!!!!!!IMPORTANT STUFFF THAT I"LL ADD: feathers will drop 4 extra for every 30 intervals of the bar. (if food is eaten/action is performed when given bar is at 147 and goes to 150, feathers are given. same goes for bar level 1, to bar level 30. timing is everything. same goes for if the bar goes DOWN, but only 2 extra are given.)!!!!!!!!!!!!!!
+  !!!!!!!!!!!!!!!!IMPORTANT TO NOTE THAT THE ABOVE FUNCTION ONLY WORKS WITH THE RESPECTIVE USAGE OF CLEANING, PLAYING, OR FEEDING. IF THE HAPPINESS BAR GOES UP AS A RESULT OF CLEANING, NO EXTRA FEATHERS ARE GIVEN, BUT IF IT IS BECAUSE OF PLAYING, THEN YES.!!!!!!!!
+  basically no need for the 'work()' function
+  when a birb's bars increase, you have a chance to earn birb feathers by finding and clicking on it before it disappears (it will spawn somewhere random on the screen)
+  storage options for water
+  all food is temporary, resets when level ends~list of foods:
+  tomato soup: fills chonkiness
+  ice cream: temporarily pauses drainage
+  chalice: decreases cooldown time
+  meaty meal: fills happiness
+  smol caik: feather multiplier
+  seeb: feather drainer (gets feathers from drainage)
+  ramen: full recovery
+  sooop: increases all
+  boba: fills hygiene
+  big caik: chonkiness +, happiness +
+  salad: chonkiness -, happiness + 
+  apples: level-up delay
+  borger: increase powerlines (more about this later once i figure it out)
+  nuggies: 
+  game over screen: rickroll :D
+  //ok these are likely my last ideas:
+  [aformentioned powerlines] adding a circle, surrounded by 10 ish smaller circles. you move the center circle around the confines of the bordering circles around it, which are arranged in a circular fashion. how close u are to each circle determines how much the upgrade (border circles are upgrades) are amplified
+  
+  upgrades are the affects of food items.
+  adding three movable sliders that correspond to another. they determine to what extent feeding playing or cleaning will affect all of the minusing or adding of the bars (inverse) tradeoff, change cost 2 feather
+  -->
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grape+Nuts&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>borborb orb</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body style="background-color:#fffdd0">
+  
+  <h1 style="font-size:40px;font-family: 'Fredoka One', cursive;color:#ffcc99;position:absolute;z-index: -1;">borborb
+  orb</h1>
+  <button2 id="help" onclick="help()">?</button2>
+  <button id="feed" onclick="feed()">Feed</button>
+  <button id="play" onclick="play()">Play</button>
+  <button id="clean" onclick="clean()">Clean</button>
+
+  <help id="helppanel">
+    <center><p style="font-size: 30px">HOW TO PLAY:</p>
+    <p>~~~A Birb Game~~~</p>
+      <small><em>Click the (?) to remove panel</em></small></center>
+    <p><strong>Bar system:</strong>
+      Play with, feed, and clean your pet birb to increase the filling of your bars!
+      You can enhance these fillings with the usage of food and variability sliders!
+      <br><hr>
+      <strong>Level Progression:</strong>
+      Each level passes with the earning of a certain amount of feathers. Bars drain faster as the game progresses. If your bird loses one or more of its bars, you lose. The game is won when 20 levels are passed.
+      <br><hr>
+      <strong>Food and Feathers:</strong>
+      Food is used to enhance your actions and can be purchased with feathers in the shop. All food gives abilities
+    <br><hr>
+      <strong>Abilities and Variation Bars:</strong> There are two types of abilities: temporary food abilities and permanent powerline abilities. Variation bars serve as an intensifier/weakening extra ability. Descriptions of food and List of powerline abilities below.
+  <br><hr>
+  <strong>Bar transfer & food transfer:</strong> Bar transfers allow you to transfer values from one bar to another. Food transfers allow you to switch the abilities and bar restoring properties of food.
+    !!!!!!!!!!!!!!!!!!!IMPORTANT STUFFF THAT I"LL ADD: feathers will drop 4 extra for every 30 intervals of the bar. (if food is eaten/action is performed when given bar is at 147 and goes to 150, feathers are given. same goes for bar level 1, to bar level 30. timing is everything. same goes for if the bar goes DOWN, but only 2 extra are given.)!!!!!!!!!!!!!!
+  !!!!!!!!!!!!!!!!IMPORTANT TO NOTE THAT THE ABOVE FUNCTION ONLY WORKS WITH THE RESPECTIVE USAGE OF CLEANING, PLAYING, OR FEEDING. IF THE HAPPINESS BAR GOES UP AS A RESULT OF CLEANING, NO EXTRA FEATHERS ARE GIVEN, BUT IF IT IS BECAUSE OF PLAYING, THEN YES.!!!!!!!!</p>
+  
+  <button onclick="help()">Got it!</button>
+  </center>
+      
+
+   <!--
+    so it's like when it's pressed it checks if the help panel has display:hidden and if it does, make it appear, if it doesn't, does it play the animation on click kk lol never learned that 
+    that means it's already displaying, so then make it disappear
+
+    yeah
+no-ice
+    
+    -->
+
+  </help>
+  <help id="helppanel2">
+    <div id = "colordata"style= "background-color:#ffe3f5;">Chance of extra feather</div>
+    <div id = "colordata"style= "background-color:#b4ffb2;">Increase bar storage</div>
+    <div id = "colordata"style= "background-color:#ffeeab;">Lengthier purge</div>
+    <div id = "colordata"style= "background-color:#e6d1f2;">Increased chance of random food grant</div>
+    <div id = "colordata"style= "background-color:#ccf2ff;">Cheapens food</div>
+    <div id = "colordata"style= "background-color:#ffc69e;">More effective bar transfers</div>
+    <div id = "colordata"style= "background-color:#e0ffab;">Reduced cooldown</div>
+    <div id = "colordata"style= "background-color:#ffbae6;">Increased chance of more effective action</div>
+    <div id = "colordata"style= "background-color:#fdfd95;">More supplies during level increase</div>
+    <div id = "colordata"style= "background-color:#b8b5ff;">Increased chance of revival</div>
+    <div id = "colordata"style= "background-color:#f3f2fc;">Increased bar filling for everything</div>
+    <div id = "colordata"style= "background-color:#fcf7f2;">Chance of random bar filling</div>
+  </help>
+  <div id="bars">
+    <div id="text">Happiness</div>
+    <div class="bar"id="happiness">
+      <div class="fill"id="happinessbar"></div>
+    </div>
+    
+    <div id="text">Chonkiness</div>
+    <div class="bar"id="chonkiness">
+      <div class="fill"id="chonkibar"></div>
+    </div>
+    
+    <div id="text">Hygiene</div>
+    <div class="bar"id="hygiene">
+      <div class="fill"id="hygienebar"></div>
+    </div>
+    <span id="feathercount" style="font-size:25px;color: #a4b9f9">Feathers: 0</span><img src="feather.png">
+  </div>
+
+
+  <p id="img"></p> <!--birb :0-->
+  <p id="dirt"></p>
+
+  <p id="animate"></p>
+
+  <div id="achieve2space"></div>
+  <div id="achievespace"></div>
+  
+  <div id="eyesock" ></div>
+  <div id="eyesoc" ></div> 
+  <div id="poopil" ></div>
+  <div id="eyeglimmer" ></div>
+  
+  <div id="eyesock2" ></div>
+  <div id="poopil2" ></div>
+  <div id="eyeglimmer2" ></div>
+  
+  <script src="script.js"></script>
+  <script src="birbeyes2.js"></script>
+  <script src="store.js"></script>
+  <script src="powerlines.js"></script>
+  <div id="bars2" oncontextmenu ="return false">
+
+
+  <div id="foodslot" onclick = "eatfood('0')"oncontextmenu="buyfood(0)"><img id="smolfood" src="food items/tomatosoup.png"><div class="stock"id="tomato soup">0</div><div class="price">4<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('1')"oncontextmenu="buyfood(1)"><img id="smolfood"src="food items/apples.png"><div class="stock"id="apples">0</div><div class="price">2<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('2')"oncontextmenu="buyfood(2)"><img id="smolfood"src="food items/bigcaik.png"><div class="stock"id="big caik">0</div><div class="price">7<img src="feather.png"></div></div><!---------------------------------------------->
+  <div id="foodslot"  onclick = "eatfood('3')"oncontextmenu="buyfood(3)"><img id="smolfood"src="food items/boba.png"><div class="stock"id="boba">0</div><div class="price">3<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('4')"oncontextmenu="buyfood(4)"><img id="smolfood"src="food items/borger.png"><div class="stock"id="burger">0</div><div class="price">3<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('5')"oncontextmenu="buyfood(5)"><img id="smolfood"src="food items/chalice.png"><div class="stock"id="chalice">0</div><div class="price">9<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('6')"oncontextmenu="buyfood(6)"><img id="smolfood"src="food items/icecream.png"><div class="stock"id="ice cream">0</div><div class="price">10<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('7')"oncontextmenu="buyfood(7)"><img id="smolfood"src="food items/meatymeal.png"><div class="stock"id="meaty meal">0</div><div class="price">3<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('8')"oncontextmenu="buyfood(8)"><img id="smolfood"src="food items/nuggies.png"><div class="stock"id="nuggets">0</div><div class="price">3<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('9')"oncontextmenu="buyfood(9)"><img id="smolfood"src="food items/ramen.png"><div class="stock"id="ramen">0</div><div class="price">6<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('10')"oncontextmenu="buyfood(10)"><img id="smolfood"src="food items/salad.png"><div class="stock"id="salad">0</div><div class="price">1<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('11')"oncontextmenu="buyfood(11)"><img id="smolfood"src="food items/seeb.png"><div class="stock"id="seeb">0</div><div class="price">12<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('12')"oncontextmenu="buyfood(12)"><img id="smolfood"src="food items/smolcaik.png"><div class="stock" id="smol caik">0</div><div class="price">7<img src="feather.png"></div></div>
+  <div id="foodslot"  onclick = "eatfood('13')" oncontextmenu="buyfood(13)"><img id="smolfood"src="food items/soooop.png"><div class="stock" id="soup">0</div><div class="price">5<img src="feather.png"></div></div>
+  </div>
+  
+  <div id="nucleus"></div>
+  <div id="nucleusborder"></div>
+  <div id="upgrade1"></div>
+  <div id="upgrade2"></div>
+  <div id="upgrade3"></div>
+  <div id="upgrade4"></div>
+  <div id="upgrade5"></div>
+  <div id="upgrade6"></div>
+  <div id="upgrade7"></div>
+  <div id="upgrade8"></div>
+  <div id="upgrade9"></div>
+  <div id="upgrade10"></div>
+  <div id="upgrade11"></div>
+  <div id="upgrade12"></div>
+<canvas id="myCanvas" style="position:absolute;z-index:-10;background-color:transparent"></canvas>
+</body>
+
+</html>

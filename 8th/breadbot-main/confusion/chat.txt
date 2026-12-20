@@ -1,0 +1,19 @@
+L:  ayy
+  
+K:  1. We are removing the "70% of every sale" thing
+    2. Cinema __tickets__ go in inventory (CT) but the movies do not, if u buy a movie u can watch anytime ig, tickets are for seperate movies
+    3. drop pets off at pet daycare (in bread town)
+    4. pets are not allowed in the mall or library
+
+K:  um im gonna have to change all the descs and will update tree.md when im done btw
+
+L:  sure sure :D
+
+K:  finished editing gonna update tree.md now
+    also we should get a /help probably
+
+L:  oh yea
+
+K:  fixed tree.md
+
+K: where is ideas ;-;

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <link href='https://fonts.googleapis.com/css?family=Quicksand' rel='stylesheet'>
+    <title>replit</title>
+
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    
+    <a href="https://en.wikipedia.org/wiki/PogChamp" title="The origin of pog"><img src="images/pog.png" style="top:0px;
+   right:0px;height:50px;width:50px;position:absolute"></a>
+    
+    <center><div class="div">
+      
+      <h1>POGINATOR</h1>
+      
+      <p id="type"></p>
+
+      <a href="POGINATOR.html" class="line"><i class="fas fa-caret-right"></i>  ENTER</a>
+
+      <p>In addition, this is not linked to a database (owner is too lazy to code that). If you keep on testing yourself, you will get different results. Your first result will be the accurate one</p>
+
+      <h2>About the Poginator</h2>
+      This is a machine which will read your mind and thoughts, and finally output a percentage value about your pog-ness. These readings at never shown, but you may feel a faint wave course through your mind as the poginator collects information. <br>A precentage of 100 means that you are a truly enlightened pogchamp, but that is almost impossible. And the other end of the spectrum, 0%, means you are not pog at all- also unlikely.
+
+      <br><br>
+
+      <h2>Side Effects of the Poginator</h2>
+      A Poginator test doesn't do any immediate physical harm. Possible long-term side effects may include depression, as the user comes to accept that they are not pog.
+
+      <br><br>
+
+      <small>©2022 Eucatastrophe. All rights reserved.</small>
+
+    </div></center>
+
+    <script>
+      var i = 0;
+      var text = "Welcome. Please take a seat, and clear your mind, so the poginator can judge how pog you truly are."; /* The text */
+      var speed = 50; /* The speed/duration of the effect in milliseconds */
+
+      function this_() {
+      if (i < text.length) {
+        document.getElementById("type").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(this_, speed);
+      }
+    }
+
+
+    this_()
+    </script>
+
+    <script src="https://kit.fontawesome.com/34af1e5ff7.js" crossorigin="anonymous"></script>
+    
+  </body>
+</html>
